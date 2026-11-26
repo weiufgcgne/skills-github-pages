@@ -1,3 +1,3 @@
 ---
-title: Welcome to my blog!
+title: I learn how to make a site
 ---
